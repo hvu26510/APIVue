@@ -1,0 +1,6 @@
+@APIVue_HostAddress = http://localhost:5002
+
+GET {{APIVue_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
